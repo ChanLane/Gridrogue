@@ -1,0 +1,6 @@
+{
+  "name": "Ten by Ten",
+  "description": "Minimalist 2D turn-based 10x10 grid game with player and enemy movement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
